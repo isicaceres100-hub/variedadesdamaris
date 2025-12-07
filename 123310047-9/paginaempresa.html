@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imprenta Damaris</title>
+    <style>
+        /* Estilos Generales */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4; /* Fondo suave */
+            color: #333;
+        }
+
+        /* Encabezado y Título */
+        header {
+            background-color: #007bff; /* Color primario azul */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        /* Navegación (Pestañas) */
+        .tabs {
+            text-align: center;
+            background-color: #333; /* Fondo oscuro para la barra de navegación */
+            padding: 10px 0;
+        }
+
+        .tab-button {
+            background-color: #555;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 0 5px;
+            cursor: pointer;
+            font-size: 1.1em;
+            transition: background-color 0.3s, color 0.3s;
+            border-radius: 5px;
+        }
+
+        .tab-button:hover {
+            background-color: #0056b3; /* Tono más oscuro de azul en hover */
+        }
+
+        .tab-button.active {
+            background-color: #007bff; /* Color activo */
+            color: white;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Contenido de la Sección */
+        .content-section {
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 900px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            display: none; /* Ocultar por defecto */
+        }
+
+        .content-section.active {
+            display: block; /* Mostrar la sección activa */
+        }
+
+        /* Títulos de Contenido */
+        .content-section h2 {
+            text-align: center;
+            color: #007bff;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+        
+        /* Párrafos de Descripción */
+        .content-section p {
+            text-align: justify;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        /* Imágenes */
+        .image-container {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .image-container img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover; /* Asegura que la imagen cubra el área sin distorsión */
+            margin: 10px;
+            border: 3px solid #ddd;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .image-container img:hover {
+            transform: scale(1.05); /* Efecto ligero al pasar el ratón */
+            border-color: #007bff;
+        }
+
+        /* Ajustes para el logo */
+        #logo {
+            margin-top: 10px;
+            margin-bottom: 20px;
+            display: block; /* Para que 'center' funcione bien dentro del header */
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Imprenta Damaris</h1>
+        <center><img src="imagenlogo.jpeg" alt="Logo Imprenta Damaris" id="logo" width="150" height="150"></center>
+    </header>
+
+    <div class="tabs">
+        <button class="tab-button active" onclick="openSection(event, 'info_ubicacion')">Info y Ubicación</button>
+        <button class="tab-button" onclick="openSection(event, 'arreglos')">Arreglos</button>
+        <button class="tab-button" onclick="openSection(event, 'camisas')">Camisas</button>
+        <button class="tab-button" onclick="openSection(event, 'tazas_botes')">Tazas y Botes</button>
+    </div>
+
+    <div id="info_ubicacion" class="content-section active">
+        <h2>Información y Ubicación</h2>
+        <p>Imprenta Damararis es un negocio que está ubicado en la primera etapa de la colonia Nuevo San Juan, tomando de la calle principal, cinco cuadras adentro. Se encuentra justo a la par de una pulpería al lado izquierdo de la calle. Esta empresa empezó a laborar desde el año 2019 y desde entonces ha crecido y sigue creciendo. Si quieres encontrar servicios desde fotocopias hasta arreglos o tazas e incluso otras cosas personalizadas, las puedes encontrar ahí con una excelente atención y un producto de calidad que vale la pena.</p>
+        <div class="image-container">
+            <img src="ubi1.jpeg" alt="Ubicación 1">
+            <img src="ubi2.jpeg" alt="Ubicación 2">
+        </div>
+    </div>
+
+    <div id="arreglos" class="content-section">
+        <h2>Arreglos</h2>
+        <p>Se manejan arreglos de todo tipo: desde arreglos para el Día del Padre, Día de la Madre, también arreglos para cumpleaños y también arreglos casuales.</p>
+        <div class="image-container">
+            <img src="arreglo1.jpeg" alt="Arreglo 1">
+            <img src="arreglo2.jpeg" alt="Arreglo 2">
+            <img src="arreglo3.jpeg" alt="Arreglo 3">
+        </div>
+    </div>
+
+    <div id="camisas" class="content-section">
+        <h2>Camisas Personalizadas</h2>
+        <p>Al igual que los arreglos, se manejan camisas personalizadas de todo tipo que desees. Aquí tienes unos ejemplos:</p>
+        <div class="image-container">
+            <img src="camisa1.jpeg" alt="Camisa Personalizada 1">
+            <img src="camisa2.jpeg" alt="Camisa Personalizada 2">
+            <img src="camisa3.jpeg" alt="Camisa Personalizada 3">
+        </div>
+    </div>
+
+    <div id="tazas_botes" class="content-section">
+        <h2>Tazas y Botes Personalizados</h2>
+        <p>Al igual que los servicios antes mencionados, las tazas y los botes también se pueden pedir de cualquier cosa que usted desee.</p>
+        <div class="image-container">
+            <img src="taza1.jpeg" alt="Taza Personalizada 1">
+            <img src="taza2.jpeg" alt="Taza Personalizada 2">
+            <img src="bote1.jpeg" alt="Bote Personalizado 1">
+        </div>
+    </div>
+
+    <script>
+        // Función para mostrar la sección seleccionada y ocultar las demás
+        function openSection(evt, sectionName) {
+            var i, tabcontent, tablinks;
+
+            // Ocultar todos los elementos con la clase "content-section"
+            tabcontent = document.getElementsByClassName("content-section");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+            }
+
+            // Eliminar la clase "active" de todos los botones de pestaña
+            tablinks = document.getElementsByClassName("tab-button");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(" active", "");
+            }
+
+            // Mostrar la sección actual y añadir la clase "active" al botón que se hizo clic
+            document.getElementById(sectionName).style.display = "block";
+            evt.currentTarget.className += " active";
+        }
+
+        // Mostrar la primera sección por defecto al cargar la página
+        document.addEventListener("DOMContentLoaded", function() {
+            document.getElementById("info_ubicacion").style.display = "block";
+            document.querySelector(".tab-button").classList.add("active");
+        });
+    </script>
+
+</body>
+</html>
